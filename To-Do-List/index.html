@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To Do List</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+        integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+</body>
+<div class="container">
+    <h1><i class="fas fa-check-circle"></i>My Todo List</h1>
+    <div class="input-container">
+        <input type="text" id="input" placeholder="what needs to be done?">
+        <button id="add-task"><i class="fa-solid fa-plus"></i></button>
+    </div>
+    <div class="filters">
+        <button class="filterBtn active" data-filter = "all">All</button>
+        <button class="filterBtn" data-filter="active">Active</button>
+        <button class="filterBtn" data-filter="completed">Completed</button>
+    </div>
+    <ul id="task-list">
+        <!-- <li class="empty">Your to-do list is empty!</li> -->
+    </ul>
+    <div class="list-footer">
+        <span><span id="count">0</span> items left</span>
+        <button id="clear">clear Completed</button>
+    </div>
+</div>
+<script src="script.js"></script>
+</body>
+
+</html>
